@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TOLGOGE PROXIES</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#071426;color:white;font-family:Arial,sans-serif}
+header{text-align:center;padding:35px 15px;background:#10243c}
+h1{color:#42a5ff}
+main{max-width:650px;margin:auto;padding:18px}
+.card{background:#10243c;padding:20px;margin:16px 0;border-radius:12px}
+.price{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid #29425d}
+button{background:#168cff;color:white;border:0;padding:13px;border-radius:7px;width:100%;font-weight:bold;margin-top:10px}
+input,textarea{width:100%;padding:13px;margin-top:10px;border:0;border-radius:7px}
+.small{color:#b8c8da}
+</style>
+</head>
+<body>
+<header>
+<h1>TOLGOGE PROXIES</h1>
+<p>Reliable Proxy Packages & Customer Support</p>
+</header>
+<main>
+<section class="card">
+<h2>Our Proxy Packages</h2>
+<div class="price"><span>750MB</span><b>$3.50</b></div>
+<div class="price"><span>2GB</span><b>$8.50</b></div>
+<div class="price"><span>50GB Monthly</span><b>$140</b></div>
+<p class="small">Select a package and contact us to request it.</p>
+</section>
+<section class="card">
+<h2>Customer Chat</h2>
+<input id="username" placeholder="Your username">
+<textarea id="message" placeholder="Write your message"></textarea>
+<button onclick="sendMessage()">Send Message</button>
+<p id="status" class="small"></p>
+</section>
+<section class="card">
+<h2>Customer Reviews</h2>
+<textarea id="review" placeholder="Write your review"></textarea>
+<button onclick="sendReview()">Submit Review</button>
+<p class="small">Reviews are checked before publication.</p>
+</section>
+</main>
+<script>
+function sendMessage(){
+ document.getElementById("status").textContent=
+ "Chat service will be connected in the next setup step.";
+}
+function sendReview(){
+ alert("Review service will be connected in the next setup step.");
+}
+</script>
+</body>
+</html>
